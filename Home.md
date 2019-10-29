@@ -15,7 +15,7 @@ The following is the documentation for the Alexa Adelphi Academic Calendar Inter
 
 
 ## Opening the application
-Assuming you have set up everything correctly in your developer console (see [README](https://github.com/brianseidl/aaaci#aaaci)), you must begin with key phrase `Adelphi Academic Calendar.`  Alexa will then respond with, `Welcome to Adelphi Academic Calendar.`  You will now be able to interact with our Alexa interface.
+Assuming you have set up everything correctly in your developer console (see [README](https://github.com/brianseidl/aaaci#aaaci)), you must begin with key phrase "Adelphi Academic Calendar."  Alexa will then respond with, "Welcome to Adelphi Academic Calendar."  You will now be able to interact with our Alexa interface.
 
 # Commands
 There are several types of processes that you can have Alexa perform.
